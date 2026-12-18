@@ -14,3 +14,10 @@
 .timeline-thumb img{display:block;width:100%;height:100%;min-height:150px;max-height:230px;object-fit:cover}
 @media(max-width:800px){.timeline-item.has-thumb{grid-template-columns:70px minmax(0,1fr) 150px;gap:12px}.timeline-thumb img{min-height:130px}}
 @media(max-width:560px){.timeline-item.has-thumb{grid-template-columns:1fr}.timeline-item.has-thumb .date{padding:0 0 0 4px}.timeline-item.has-thumb .timeline-thumb{grid-row:3;max-height:190px}.timeline-item.has-thumb .timeline-thumb img{height:180px;min-height:180px}}
+
+/* Explicit image column layout; keep thumbnail visible beside the lesson card */
+.timeline-item.has-thumb{display:grid!important;grid-template-columns:100px minmax(0,1fr) 210px!important;gap:20px;align-items:stretch}
+.timeline-item.has-thumb .timeline-thumb{display:block!important;visibility:visible!important;width:100%;min-width:0;min-height:150px;margin:0;overflow:hidden;align-self:stretch}
+.timeline-item.has-thumb .timeline-thumb img{display:block!important;width:100%;height:100%;min-height:150px;max-height:240px;object-fit:cover}
+@media(max-width:800px){.timeline-item.has-thumb{grid-template-columns:70px minmax(0,1fr) 150px!important;gap:12px}.timeline-item.has-thumb .timeline-thumb img{min-height:130px}}
+@media(max-width:560px){.timeline-item.has-thumb{grid-template-columns:minmax(0,1fr)!important}.timeline-item.has-thumb .date{padding:0 0 0 4px}.timeline-item.has-thumb .timeline-thumb{grid-row:auto;max-height:190px}.timeline-item.has-thumb .timeline-thumb img{height:180px;min-height:180px}}
